@@ -11,10 +11,10 @@
 **一键打开（推荐）**：按 `Ctrl+Shift+P` 打开命令面板，运行
 **Markdown 注释样式: 打开注释样式 CSS**，直接在编辑器中打开样式文件。
 
-**完整路径**（可选中复制，版本号升级后目录名中的版本会变化）：
+**完整路径**（`%USERPROFILE%` 代表你的用户目录，在文件资源管理器地址栏粘贴即可自动展开；目录名中的 `<版本>` 随插件版本变化）：
 
 ```text
-C:\Users\许宸滔\.vscode\extensions\local.md-preview-comment-style-1.1.0\markdown-preview-comment.css
+%USERPROFILE%\.vscode\extensions\local.md-preview-comment-style-<版本>\markdown-preview-comment.css
 ```
 
 也可以点击插件详情页右侧 Installation 区块的 **Size** 一行，用资源管理器打开插件安装目录（悬停可看到完整路径）。
