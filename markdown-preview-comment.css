@@ -1,0 +1,16 @@
+/* Override VS Code built-in highlight.css comment style in Markdown preview:
+   built-in .hljs-comment { color: #57A64A; font-style: italic } (dark),
+   .vscode-light .hljs-comment { color: #008000 } (light).
+   Unified here to soft grey-blue #9DB8CC, no italics. */
+.vscode-dark .hljs-comment,
+.vscode-dark .hljs-quote,
+.vscode-dark .hljs-doctag,
+.vscode-light .hljs-comment,
+.vscode-light .hljs-quote,
+.vscode-light .hljs-doctag,
+.hljs-comment,
+.hljs-quote,
+.hljs-doctag {
+  color: #9DB8CC !important;
+  font-style: normal !important;
+}

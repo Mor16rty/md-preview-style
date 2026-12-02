@@ -1,0 +1,30 @@
+{
+	"name": "md-preview-comment-style",
+	"displayName": "Markdown Preview Comment Style",
+	"description": "覆盖 Markdown 预览中代码注释的颜色（灰蓝 #9DB8CC）并去掉斜体。命令面板可一键打开样式 CSS。",
+	"version": "1.1.0",
+	"publisher": "local",
+	"license": "UNLICENSED",
+	"engines": {
+		"vscode": "^1.75.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"main": "./extension.js",
+	"activationEvents": [
+		"onCommand:mdPreviewCommentStyle.openCss"
+	],
+	"contributes": {
+		"commands": [
+			{
+				"command": "mdPreviewCommentStyle.openCss",
+				"title": "打开注释样式 CSS",
+				"category": "Markdown 注释样式"
+			}
+		],
+		"markdown.previewStyles": [
+			"markdown-preview-comment.css"
+		]
+	}
+}
